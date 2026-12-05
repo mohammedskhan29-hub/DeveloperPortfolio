@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+pycache/
+*.py[cod]
+*.pyc
+
+# Environment variables
+.env
+
+# macOS / OS metadata
+.DS_Store
