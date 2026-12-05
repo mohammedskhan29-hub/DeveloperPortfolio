@@ -1,0 +1,75 @@
+...
+##ls -la:
+total 100
+drwxr-x--- 13 tknix tknix  4096 Dec  4 03:55 .
+drwxr-xr-x  3 root  root   4096 Sep 18 06:35 ..
+-rw-------  1 tknix tknix 13698 Dec  4 15:07 .bash_history
+-rw-r--r--  1 tknix tknix   220 Sep 18 06:35 .bash_logout
+-rw-r--r--  1 tknix tknix  3771 Sep 18 06:35 .bashrc
+drwxr-x---  4 tknix tknix  4096 Sep 18 06:41 .cache
+drwxr-x---  4 tknix tknix  4096 Oct  1 04:05 .config
+drwxr-xr-x  7 tknix tknix  4096 Nov 12 06:12 .git
+-rw-r--r--  1 tknix tknix   100 Nov  8 19:15 .gitconfig
+drwxr-xr-x  2 tknix tknix  4096 Sep 18 06:41 .landscape
+-rw-------  1 tknix tknix    20 Nov 12 06:42 .lesshst
+drwx------  3 tknix tknix  4096 Nov  7 18:38 .local
+-rw-rw-r--  1 tknix tknix     0 Dec  5 06:17 .motd_shown
+-rw-r--r--  1 tknix tknix   807 Sep 18 06:35 .profile
+-rw-------  1 tknix tknix  2460 Nov  7 18:36 .viminfo
+drwxr-xr-x  3 tknix tknix  4096 Dec  5 06:21 DeveloperPortfolio
+drwxr-xr-x  2 tknix tknix  4096 Nov  7 19:50 cse103_backups
+drwxr-xr-x  6 tknix tknix  4096 Dec  4 03:53 cse103_lab
+drwxr-xr-x  3 tknix tknix  4096 Dec  4 04:01 developer-portfolio
+drwxr-xr-x  4 tknix tknix  4096 Oct  7 17:29 linux_basics
+drwx------  4 tknix tknix  4096 Oct  8 04:27 snap
+-rw-r--r--  1 tknix tknix  5645 Nov 12 06:05 users.json
+
+##ps aux | head -10:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24596 14928 ?        Ss   06:31   0:01 /sbin/init
+root           2  0.0  0.0   3120  2048 ?        Sl   06:31   0:00 /init
+root           7  0.0  0.0   3120  1792 ?        Sl   06:31   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50380 16128 ?        S<s  06:31   0:00 /usr/lib/systemd/systemd-journald
+systemd+      81  0.0  0.1  22416 13824 ?        Ss   06:31   0:00 /usr/lib/systemd/systemd-resolved
+root          85  0.2  0.1  35340 11904 ?        Ss   06:31   0:13 /usr/lib/systemd/systemd-udevd
+root         169  0.0  0.0 159340  1540 ?        Ssl  06:31   0:00 snapfuse /var/lib/snapd/snaps/core22_2955.snap /snap/core22/2955 -o ro,nodev,allow_other,suid
+root         170  0.0  0.0 159340  1668 ?        Ssl  06:31   0:00 snapfuse /var/lib/snapd/snaps/core24_2124.snap /snap/core24/2124 -o ro,nodev,allow_other,suid
+root         172  0.0  0.0  85476  1284 ?        Ssl  06:31   0:00 snapfuse /var/lib/snapd/snaps/core26_750.snap /snap/core26/750 -o ro,nodev,allow_other,suid
+
+##df -h:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         275G  254G   21G  93% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.5G  954G   1% /
+none            3.9G   84K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  2.7M  3.8G   1% /init
+none            3.9G  856K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   76K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   76K  3.9G   1% /mnt/wslg/doc
+C:\             275G  254G   21G  93% /mnt/c
+D:\             201G  165G   36G  83% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+snapfuse         74M   74M     0 100% /snap/core22/2955
+snapfuse         67M   67M     0 100% /snap/core24/2124
+snapfuse         61M   61M     0 100% /snap/core26/750
+snapfuse         61M   61M     0 100% /snap/core26/848
+snapfuse         11M   11M     0 100% /snap/htop/6487
+snapfuse        4.7M  4.7M     0 100% /snap/htop/6664
+snapfuse         45M   45M     0 100% /snap/snapd/28254
+snapfuse        4.5M  4.5M     0 100% /snap/tree/54
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+none            1.0M     0  1.0M   0% /run/credentials/console-getty.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+snapfuse         33M   33M     0 100% /snap/snapd/28332
+snapfuse         75M   75M     0 100% /snap/core22/3177
+
+##free -h:
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       579Mi       6.9Gi       3.8Mi       286Mi       7.0Gi
+Swap:          2.0Gi          0B       2.0Gi
